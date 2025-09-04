@@ -1,0 +1,6 @@
+@APIThue_HostAddress = http://localhost:5094
+
+GET {{APIThue_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
